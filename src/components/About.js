@@ -1,7 +1,7 @@
 import React from 'react';
 import "../styles/About.css"
 import { motion } from "framer-motion";
-import ProfileImg from '../images/profile.jpg'
+import ProfileImg from '../images/sai-krishna.jpg'
 
 const About = () => {
 
@@ -38,7 +38,7 @@ const About = () => {
   </p>
                     </motion.div>
                     <motion.div initial={{x: '50', opacity: 0}} whileInView={horizontal}  className='about-img'>
-                        <img src={ProfileImg} alt="Profile" />
+                        <img src={ProfileImg} alt="Sai Krishna Dandu" />
                     </motion.div>
                   </div>
               </div>
