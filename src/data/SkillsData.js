@@ -33,6 +33,26 @@ export const SkillsData = [
         icon: <FaDatabase />,
     },
     {
+        name: "Django",
+        icon: <DiPython />,
+    },
+    {
+        name: "FastAPI",
+        icon: <DiPython />,
+    },
+    {
+        name: "PostgreSQL",
+        icon: <FaDatabase />,
+    },
+    {
+        name: "MongoDB",
+        icon: <FaDatabase />,
+    },
+    {
+        name: "ClickHouse",
+        icon: <FaDatabase />,
+    },
+    {
         name: "Microservices",
         icon: <FaPuzzlePiece />,
     },

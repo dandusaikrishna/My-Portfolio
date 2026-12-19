@@ -3,11 +3,11 @@ import "../styles/About.css"
 import { motion } from "framer-motion";
 import ProfileImg from '../images/profile.jpg'
 
-const About = () => {  
-  
+const About = () => {
+
   const horizontal ={
-    x:0, 
-    opacity: 1, 
+    x:0,
+    opacity: 1,
     transition:{type: 'spring', duration: 2,bounce: 0.3}
   }
 
@@ -22,19 +22,19 @@ const About = () => {
                   <div className="split-about">
                     <motion.div initial={{x: '-100%', opacity: 0}} whileInView={horizontal} className="about-content">
                     <p>
-    Hi, I'm Sai Krishna Dandu, a Software Engineer at Deepta AI specializing in backend development, microservices, and distributed systems. I have built scalable production systems using Go, Python, Kafka, MongoDB, and cloud technologies.
+    Hi, I'm Sai Krishna Dandu, a Backend Software Engineer with 1+ years of hands-on experience designing scalable APIs, distributed systems, and microservices across SaaS and analytics platforms.
   </p>
   <br />
   <p>
-    At Deepta AI, I developed the Email Microservice to enable asynchronous service communication between multiple micro services, ensuring reliable and scalable email delivery. I led the development of the Cohorts analytics platform, delivering user segmentation, behavioral analytics, and large-scale data export capabilities with complex filtering and segmentation.
+    I work with Python, Go, Django, FastAPI, Apache Kafka, MongoDB, PostgreSQL, and ClickHouse. My recent work includes fintech data pipelines and GIFT City payment workflows at Wealthy, event-driven email and analytics systems at Deepta AI, and SaaS backend services at GrayQuest.
   </p>
   <br />
   <p>
-    I implemented a configurable storage layer supporting AWS S3 and Google Cloud Storage (GCS) based on runtime configuration, enabling flexible cloud deployments. I worked on third-party integrations with platforms like MoEngage, connecting customers through custom webhooks and API connectors.
+    I build production-grade systems with an emphasis on reliability, observability, security, and maintainable architecture. I have delivered RBAC for 10+ roles, distributed pipelines processing 5M+ events, and asynchronous workflows with robust retry mechanisms.
   </p>
   <br />
   <p>
-    I enjoy designing reliable, high-performance systems and transforming complex business requirements into scalable software solutions. I've mentored students in DSA, solved 670+ problems on LeetCode with a peak rating of 1590, and am passionate about building impactful, production-grade systems.
+    Beyond shipping software, I have solved 730+ LeetCode problems, earned 27+ badges, and mentored students in Data Structures and Algorithms at Smart Interviews.
   </p>
                     </motion.div>
                     <motion.div initial={{x: '50', opacity: 0}} whileInView={horizontal}  className='about-img'>

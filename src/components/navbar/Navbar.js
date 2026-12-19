@@ -1,7 +1,7 @@
 import React from "react";
 import "../../styles/Navbar.css";
 import { FaHome, FaLaptop } from "react-icons/fa";
-import { BiBookContent, BiServer, BiEnvelope } from "react-icons/bi";
+import { BiBookContent, BiServer, BiEnvelope, BiBriefcaseAlt } from "react-icons/bi";
 import { FiUser } from "react-icons/fi";
 import { Link } from "react-scroll";
 import ProfileImg from "../../images/profile2.jpg";
@@ -106,11 +106,24 @@ const Navbar = ({ nav, handleNav }) => {
 							smooth={true}
 							offset={0}
 							duration={500}
+							to='experience'
+							className='mid-links'>
+							<BiBriefcaseAlt className='mid-icon' />
+							<li className='mid-link' onClick={handleNav}>
+								Experience
+							</li>
+						</Link>
+						<Link
+							activeClass='active'
+							spy={true}
+							smooth={true}
+							offset={0}
+							duration={500}
 							to='services'
 							className='mid-links'>
 							<BiServer className='mid-icon' />
 							<li className='mid-link' onClick={handleNav}>
-								Services
+								Education
 							</li>
 						</Link>
 						<Link
@@ -142,7 +155,7 @@ const Navbar = ({ nav, handleNav }) => {
 					</ul>
 					<div className='copy'>
 						<small className='copyright'>
-							© Copyright ©2024 <br /> All rights reserved |
+							© Copyright ©2026 <br /> All rights reserved |
 						</small>
 					</div>
 				</motion.div>
