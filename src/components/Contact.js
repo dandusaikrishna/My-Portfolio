@@ -36,11 +36,11 @@ const Contact = () => {
                         <div className="contact-hello">
                             <p>Say Hello</p>
                             <Link className='hello-links' to="//wa.me/+919381752077" target='_blank'>Contact Me on WhatsApp</Link>
-                            <a className='hello-links' href="mailto:228R5A0407@gmail.com" target='_blank' rel="noreferrer">228r5a0407@gmail.com</a>
+                            <a className='hello-links' href="mailto:saikrishnadandu9@gmail.com" target='_blank' rel="noreferrer">saikrishnadandu9@gmail.com</a>
                         </div>
                     </motion.div>
                     <motion.div className="right-box" initial={{opacity: 0, y: '50px'}} whileInView={verticalLeft}>
-                    
+
                         <form
                             name="contact-form"
                             method="POST"

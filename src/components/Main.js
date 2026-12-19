@@ -1,6 +1,7 @@
 import React from 'react';
 import About from './About';
 import Contact from './Contact';
+import Experience from './Experience';
 import HeroSection from './HeroSection';
 import Services from './Services';
 import Skills from './Skills';
@@ -11,6 +12,7 @@ const Main = ({nav, handleNav, closeNav}) => {
     <div onClick={closeNav } className='main'>
         <HeroSection nav={nav} handleNav={handleNav} />
         <About />
+        <Experience />
         <Skills />
         <Services />
         <Works />

@@ -96,7 +96,7 @@ const HeroSection = ({ nav, handleNav }) => {
 					<span>Sai Krishna</span> <span>Dandu</span>
 				</p>
 				<p className='hero-desc'>
-					Software Engineer at <span className='hero-desc-sub'>Deepta AI</span>
+					Backend Software Engineer at <span className='hero-desc-sub'>Wealthy</span>
 				</p>
 			</motion.div>
 			<motion.span
@@ -104,8 +104,8 @@ const HeroSection = ({ nav, handleNav }) => {
 				initial='hidden'
 				whileInView='visible'>
 				<a
-					href='Sai Krishna Dandu CV.pdf'
-					download='Sai Krishna Dandu CV'
+					href='Sai_Krishna_Dandu_Resume.pdf'
+					download='Sai_Krishna_Dandu_Resume.pdf'
 					className='hero-contact'>
 					Download CV <BiDownload className='cv-icon' />
 				</a>
